@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PermissionAuth", "PermissionAuth\PermissionAuth.csproj", "{009DF418-8217-456C-B344-777828C261F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PermissionAuth.Tests", "PermissionAuth.Tests\PermissionAuth.Tests.csproj", "{6BE59C5B-4CDE-47C7-AAF8-E95E3B981975}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{009DF418-8217-456C-B344-777828C261F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{009DF418-8217-456C-B344-777828C261F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{009DF418-8217-456C-B344-777828C261F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{009DF418-8217-456C-B344-777828C261F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6BE59C5B-4CDE-47C7-AAF8-E95E3B981975}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BE59C5B-4CDE-47C7-AAF8-E95E3B981975}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BE59C5B-4CDE-47C7-AAF8-E95E3B981975}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BE59C5B-4CDE-47C7-AAF8-E95E3B981975}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
